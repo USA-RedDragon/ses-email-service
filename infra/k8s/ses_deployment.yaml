@@ -20,7 +20,7 @@ spec:
     spec:
       containers:
       - name: ses-email-service
-        image: jacob.pub/ghcr.io/usa-reddragon/ses-email-service:main@sha256:bdd71ef99c2889e5ae7e0c598d68463914e5a0679c8458276bb6424ed6d615be
+        image: jacob.pub/ghcr.io/usa-reddragon/ses-email-service:main@sha256:d8c62fbac9a386aedc27794567211f5f99fe6b095c751c4b37a57e0143fc2e8c
         imagePullPolicy: Always
         volumeMounts:
         - name: ssl
